@@ -1,0 +1,8 @@
+# Core offline NLP extraction framework
+spacy==3.7.4
+spacy[transformers]==3.7.4
+transformers>=4.0.0
+torch
+
+# Microsoft OLE2 compound document parser for .msg files
+extract-msg==0.48.7

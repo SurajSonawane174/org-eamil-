@@ -1,0 +1,48 @@
+[
+    {
+        "source_file": "test email (2).eml",
+        "processed_date": "2026-05-25 22:52:26",
+        "subject": "test email",
+        "extracted_organizations": [
+            "HDFC",
+            "HDFC bank",
+            "LLC",
+            "Microsoft",
+            "Vertex Analytics LLC",
+            "amazon"
+        ]
+    },
+    {
+        "source_file": "test email (3).eml",
+        "processed_date": "2026-05-25 22:53:18",
+        "subject": "test email",
+        "extracted_organizations": [
+            "HDFC",
+            "HDFC bank",
+            "LLC",
+            "Microsoft",
+            "Vertex Analytics LLC",
+            "amazon"
+        ]
+    },
+    {
+        "source_file": "test email (4).eml",
+        "processed_date": "2026-05-25 22:53:53",
+        "subject": "test email",
+        "extracted_organizations": [
+            "India. Stark Industries",
+            "Pvt. Ltd",
+            "Stark Industries"
+        ]
+    },
+    {
+        "source_file": "test email (5).eml",
+        "processed_date": "2026-05-25 22:56:36",
+        "subject": "test email",
+        "extracted_organizations": [
+            "Oracle",
+            "Subway",
+            "Tata Consultancy Services"
+        ]
+    }
+]
