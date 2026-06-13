@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import api from '../services/api';
-
+import TickerResults from './TickerResult';
 export default function Extractor({ currentUser, setHistory, setResults }) {
   const [mailContent, setMailContent] = useState('');
   const [file, setFile] = useState(null);
@@ -137,6 +137,7 @@ export default function Extractor({ currentUser, setHistory, setResults }) {
           {loading ? 'Extracting...' : 'Run Extraction'}
         </button>
       </div>
+      <TickerResults></TickerResults>
     </div>
   );
 }
